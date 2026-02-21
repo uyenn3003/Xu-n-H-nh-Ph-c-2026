@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Xuân Hạnh Phúc 2026</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cau-doi left">Cung Chúc Tân Xuân</div>
+    <div class="cau-doi right">Phát Tài Phát Lộc</div>
+
+    <h1>Xuân Hạnh Phúc</h1>
+
+    <div class="loi-chuc">
+      <p>
+        <strong>🧧 LỜI CHÚC ĐẦU NĂM 🌸</strong><br />
+        Mùa xuân mang đến sự ấm áp, niềm vui và những khởi đầu mới đầy hy vọng.
+        Đây là thời khắc để mỗi người sum vầy bên gia đình và hướng tới một năm
+        tốt đẹp hơn.<br />
+        “Xuân về mang nắng ấm, Hạnh phúc đến muôn nhà.”<br />
+        Kính chúc mọi người năm mới an khang - thịnh vượng - vạn sự như ý, luôn
+        ngập tràn yêu thương và thành công.<br /><br />
+      </p>
+    </div>
+
+    <div class="album-intro">
+      <h2>📸 Khoảnh Khắc Vui Xuân Tại Trường THPT Nguyễn Trãi 📸</h2>
+    </div>
+
+    <div class="gallery">
+      <div class="polaroid">
+        <img src="https://i.ibb.co/LdK7sf0f/anh1.jpg" alt="anh1" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/93tHGvTR/anh2.jpg" alt="anh2" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/HDc6ZqTB/anh3.jpg" alt="anh3" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/MDyJwvJV/anh4.jpg" alt="anh4" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/LXHY870V/anh5.jpg" alt="anh5" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/zV9csDn9/anh6.jpg" alt="anh6" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/3yD2vDhF/anh7.jpg" alt="anh7" border="0" />
+      </div>
+      <div class="polaroid">
+        <img src="https://i.ibb.co/cXKvSKr3/anh8.jpg" alt="anh8" border="0" />
+      </div>
+    </div>
+
+    <div class="video-title">
+      🎬 Video ca nhạc Mashup "Cánh bướm vườn xuân x Xuân đã về" 🎬
+    </div>
+
+    <div class="video-section">
+      <video class="video-xuan" controls muted loop playsinline>
+        <source src="./video-xuan.mp4" type="video/mp4" />
+        Trình duyệt của bạn không hỗ trợ video.
+      </video>
+    </div>
+
+    <div id="fb-root"></div>
+    <script
+      async
+      defer
+      crossorigin="anonymous"
+      src="https://connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v18.0"
+    ></script>
+
+    <div class="facebook-section">
+      <a
+        href="https://www.facebook.com/share/p/1CEFCgAgkG/"
+        target="_blank"
+        class="fb-fancy"
+      >
+        ✨ Xem Bài Viết Xuân Hạnh Phúc Trên Facebook ✨
+      </a>
+    </div>
+
+    <div class="comment-box">
+      <h3>Bình luận</h3>
+
+      <form>
+        <label>Email:</label><br />
+        <input type="email" placeholder="Nhập email của bạn" /><br /><br />
+
+        <label>Bình luận:</label><br />
+        <textarea rows="4" placeholder="Viết cảm nghĩ của bạn..."></textarea
+        ><br />
+
+        <button type="submit">Gửi</button>
+      </form>
+    </div>
+
+    <footer class="footer-info">
+      <p>© 2026 Nhóm 4 - Lớp 12A8</p>
+      <p>Email: example@email.com</p>
+      <p>Ngày cập nhật cuối: 21/02/2026</p>
+      <p>Trang web có sử dụng video và bài viết từ internet</p>
+    </footer>
+
+    <script>
+      const symbols = ["✿", "🧧", "🌸", "✨"];
+      function createDecor() {
+        const el = document.createElement("div");
+        el.className = "decor";
+        el.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+        el.style.left = Math.random() * 100 + "vw";
+        el.style.fontSize = Math.random() * 20 + 20 + "px";
+        el.style.color = el.innerHTML === "🧧" ? "#ff0000" : "#ffcc00";
+        el.style.animationDuration = Math.random() * 3 + 4 + "s";
+        el.style.opacity = Math.random();
+        document.body.appendChild(el);
+        setTimeout(() => {
+          el.remove();
+        }, 6000);
+      }
+      setInterval(createDecor, 150);
+    </script>
+  </body>
+</html>
